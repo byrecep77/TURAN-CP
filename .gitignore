@@ -1,0 +1,32 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Runtime and logs
+*.log
+/storage/logs/*
+/storage/cache/*
+/storage/sessions/*
+
+# Backups and dumps
+*.sql
+*.sql.gz
+*.zip
+*.bak
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
